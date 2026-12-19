@@ -1,6 +1,6 @@
 ---
 name: sigmaos-openclaw-maintenance
-description: Maintain SigmaOS-openclaw (system): OpenClaw autonomous agent integration for SigmaOS
+description: "Maintain SigmaOS-openclaw (system): OpenClaw autonomous agent integration for SigmaOS"
 ---
 
 # SigmaOS-openclaw Maintenance & Parity Skill
